@@ -1,43 +1,43 @@
 {
-  "lastUpdated": "2026-12-03T00:55:07.622Z",
+  "lastUpdated": "2026-12-03T01:00:51.229Z",
   "coins": {
     "notcoin": {
-      "current_price": 0.00028171,
+      "current_price": 0.00028158,
       "ath": 0.02836145,
       "atl": 0.00026707,
-      "market_cap": 28065286,
+      "market_cap": 27973918,
       "total_supply": 102452705868.52051,
       "logo": "https://coin-images.coingecko.com/coins/images/33453/large/rFmThDiD_400x400.jpg?1701876350"
     },
     "catizen": {
-      "current_price": 0.0364117,
+      "current_price": 0.03640632,
       "ath": 1.11,
       "atl": 0.02907745,
-      "market_cap": 24552471,
+      "market_cap": 24535389,
       "total_supply": 1000000000,
       "logo": "https://coin-images.coingecko.com/coins/images/50236/large/cati.png?1726638258"
     },
     "dogs-2": {
-      "current_price": 0.00002463,
+      "current_price": 0.00002455,
       "ath": 0.00163299,
       "atl": 0.00002294,
-      "market_cap": 12726454,
+      "market_cap": 12681637,
       "total_supply": 550000000000,
       "logo": "https://coin-images.coingecko.com/coins/images/39699/large/dogs_logo_200x200.png?1723687163"
     },
     "hamster-kombat": {
-      "current_price": 0.00010986,
+      "current_price": 0.00010989,
       "ath": 0.00722201,
       "atl": 0.0001046,
-      "market_cap": 7076472,
+      "market_cap": 7073616,
       "total_supply": 100000000000,
       "logo": "https://coin-images.coingecko.com/coins/images/39102/large/hamster-removebg-preview.png?1720514486"
     },
     "not-pixel": {
-      "current_price": 0.00719164,
+      "current_price": 0.00718733,
       "ath": 0.260763,
       "atl": 0.00621237,
-      "market_cap": 1352357,
+      "market_cap": 1351555,
       "total_supply": 211598915.56883502,
       "logo": "https://coin-images.coingecko.com/coins/images/53817/large/Pixel_logo.png?1737460583"
     },
@@ -58,18 +58,18 @@
       "logo": "https://coin-images.coingecko.com/coins/images/54865/large/paws.jpg?1742193676"
     },
     "cats-2": {
-      "current_price": 1.0731e-7,
+      "current_price": 1.07248e-7,
       "ath": 0.00018159,
       "atl": 4.2832e-8,
-      "market_cap": 64387,
+      "market_cap": 64350,
       "total_supply": 600000000000,
       "logo": "https://coin-images.coingecko.com/coins/images/50426/large/logo_no_bg.png?1727689380"
     },
     "tonstation": {
-      "current_price": 8.0854e-7,
+      "current_price": 8.07676e-7,
       "ath": 0.00041871,
       "atl": 7.14091e-7,
-      "market_cap": 53251,
+      "market_cap": 53195,
       "total_supply": 65860282991.052895,
       "logo": "https://coin-images.coingecko.com/coins/images/52805/large/Group_2085666565.png?1734345201"
     },
@@ -82,7 +82,7 @@
       "logo": "https://coin-images.coingecko.com/coins/images/38279/large/circle02.png?1747412222"
     },
     "x-empire": {
-      "current_price": 0.00000351,
+      "current_price": 0.0000035,
       "ath": 0.00056127,
       "atl": 0.00000132,
       "market_cap": 0,
@@ -90,7 +90,7 @@
       "logo": "https://coin-images.coingecko.com/coins/images/50988/large/x_empire.jpg?1729666623"
     },
     "major": {
-      "current_price": 0.01848001,
+      "current_price": 0.01844708,
       "ath": 1.9,
       "atl": 0.01831658,
       "market_cap": 0,
@@ -98,7 +98,7 @@
       "logo": "https://coin-images.coingecko.com/coins/images/52184/large/major_logo.png?1732694091"
     },
     "woof-2": {
-      "current_price": 0.00000772,
+      "current_price": 0.00000771,
       "ath": 0.00081096,
       "atl": 0.00000694,
       "market_cap": 0,
@@ -106,7 +106,7 @@
       "logo": "https://coin-images.coingecko.com/coins/images/53724/large/woof-logo.png?1737129864"
     },
     "tapswaptoken": {
-      "current_price": 0.00043429,
+      "current_price": 0.00043383,
       "ath": 0.01701854,
       "atl": 0.00016919,
       "market_cap": 0,
