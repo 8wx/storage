@@ -1,43 +1,43 @@
 {
-  "lastUpdated": "2026-12-31T23:55:08.945Z",
+  "lastUpdated": "2027-01-01T00:01:04.437Z",
   "coins": {
     "notcoin": {
-      "current_price": 0.00028325,
+      "current_price": 0.00028347,
       "ath": 0.02836145,
       "atl": 0.00019468,
-      "market_cap": 28163013,
+      "market_cap": 28184897,
       "total_supply": 102452705868.52051,
       "logo": "https://coin-images.coingecko.com/coins/images/33453/large/rFmThDiD_400x400.jpg?1701876350"
     },
     "catizen": {
-      "current_price": 0.03951099,
+      "current_price": 0.0395356,
       "ath": 1.11,
       "atl": 0.02555966,
-      "market_cap": 26108153,
+      "market_cap": 26124412,
       "total_supply": 1000000000,
       "logo": "https://coin-images.coingecko.com/coins/images/50236/large/cati.png?1726638258"
     },
     "dogs-2": {
-      "current_price": 0.00002181,
+      "current_price": 0.0000218,
       "ath": 0.00163299,
       "atl": 0.00001767,
-      "market_cap": 11271605,
+      "market_cap": 11266656,
       "total_supply": 550000000000,
       "logo": "https://coin-images.coingecko.com/coins/images/39699/large/dogs_logo_200x200.png?1723687163"
     },
     "hamster-kombat": {
-      "current_price": 0.00009257,
+      "current_price": 0.00009267,
       "ath": 0.00722201,
       "atl": 0.00007888,
-      "market_cap": 5959367,
+      "market_cap": 5965932,
       "total_supply": 100000000000,
       "logo": "https://coin-images.coingecko.com/coins/images/39102/large/hamster-removebg-preview.png?1720514486"
     },
     "not-pixel": {
-      "current_price": 0.00654251,
+      "current_price": 0.00654257,
       "ath": 0.260763,
       "atl": 0.00545955,
-      "market_cap": 1219812,
+      "market_cap": 1219824,
       "total_supply": 209998915.56883502,
       "logo": "https://coin-images.coingecko.com/coins/images/53817/large/Pixel_logo.png?1737460583"
     },
@@ -90,7 +90,7 @@
       "logo": "https://coin-images.coingecko.com/coins/images/50988/large/x_empire.jpg?1729666623"
     },
     "major": {
-      "current_price": 0.01872669,
+      "current_price": 0.01866919,
       "ath": 1.9,
       "atl": 0.01394207,
       "market_cap": 0,
